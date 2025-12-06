@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hayden Creek Luxe Salon - Premium hair styling and beauty services in Hayden, Idaho. Experience luxury salon services with our talented team of stylists.">
+  <meta name="keywords" content="salon, hair salon, Hayden Idaho, luxury salon, hair styling, beauty services">
+
+  <title>Hayden Creek Luxe Salon | Hayden, Idaho</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arsenal:wght@400;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="header header--transparent">
+    <nav class="nav container">
+      <a href="index.html" class="nav__logo">Hayden Creek Luxe Salon & Spa</a>
+
+      <ul class="nav__menu">
+        <li><a href="team.html" class="nav__link">Meet the Team</a></li>
+        <li><a href="services.html" class="nav__link">Our Services</a></li>
+        <li><a href="tel:+12085783555" class="nav__link nav__link--phone">(208) 578-3555</a></li>
+      </ul>
+
+      <button class="nav__toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+    <div class="nav__overlay"></div>
+  </header>
+
+  <main>
+    <!-- Hero Image Slider -->
+    <section class="hero-slider">
+      <!-- Slides -->
+      <div class="hero-slider__slides">
+        <div class="hero-slider__slide">
+          <img src="images/hero/HCP Main.jpg" alt="Hayden Creek Luxe Salon" class="hero-slider__image">
+        </div>
+        <div class="hero-slider__slide">
+          <img src="images/hero/Hair Services.jpg" alt="Professional hair styling services" class="hero-slider__image">
+        </div>
+        <div class="hero-slider__slide">
+          <img src="images/hero/Nail Services.jpg" alt="Nail and spa services" class="hero-slider__image">
+        </div>
+      </div>
+
+      <!-- Overlay -->
+      <div class="hero-slider__overlay"></div>
+
+      <!-- Content -->
+      <div class="hero-slider__content">
+        <h1 class="hero-slider__title">
+          <span>Hayden Creek</span>
+          <span>Luxe Salon & Spa</span>
+        </h1>
+        <a href="team.html" class="hero-slider__button">
+          Book Service
+          <span class="hero-slider__button-arrow">&rarr;</span>
+          <div class="hero-slider__button-glow"></div>
+        </a>
+      </div>
+
+      <!-- Slide Indicators -->
+      <div class="hero-slider__indicators">
+        <button class="hero-slider__indicator active" aria-label="Go to slide 1"></button>
+        <button class="hero-slider__indicator" aria-label="Go to slide 2"></button>
+        <button class="hero-slider__indicator" aria-label="Go to slide 3"></button>
+      </div>
+    </section>
+
+    <!-- Hair Services Section -->
+    <section class="features-section section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-header__subtitle">Expert Care</p>
+          <h2 class="section-header__title">Hair Services</h2>
+          <p class="section-header__description">Transform your look with our premium hair services delivered by skilled stylists</p>
+        </div>
+
+        <div class="features">
+          <!-- Features List -->
+          <div class="features__list">
+            <!-- Feature 1: Precision Cuts -->
+            <div class="features__item active" data-feature="0">
+              <div class="features__icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="6" cy="6" r="3"></circle>
+                  <circle cx="6" cy="18" r="3"></circle>
+                  <line x1="20" y1="4" x2="8.12" y2="15.88"></line>
+                  <line x1="14.47" y1="14.48" x2="20" y2="20"></line>
+                  <line x1="8.12" y1="8.12" x2="12" y2="12"></line>
+                </svg>
+              </div>
+              <div class="features__content">
+                <h3 class="features__title">Precision Cuts & Styling</h3>
+                <p class="features__description">From classic cuts to modern styles, our expert stylists craft looks tailored to your face shape, hair texture, and personal style.</p>
+                <div class="features__progress">
+                  <div class="features__progress-bar"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Feature 2: Color Services -->
+            <div class="features__item" data-feature="1">
+              <div class="features__icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                </svg>
+              </div>
+              <div class="features__content">
+                <h3 class="features__title">Color & Highlights</h3>
+                <p class="features__description">Vibrant all-over color, dimensional highlights, balayage, or subtle lowlights—our colorists create stunning, natural-looking results.</p>
+                <div class="features__progress">
+                  <div class="features__progress-bar"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Feature 3: Treatments -->
+            <div class="features__item" data-feature="2">
+              <div class="features__icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </div>
+              <div class="features__content">
+                <h3 class="features__title">Restorative Treatments</h3>
+                <p class="features__description">Deep conditioning, keratin smoothing, and scalp therapies to repair damage, add shine, and restore your hair's natural health.</p>
+                <div class="features__progress">
+                  <div class="features__progress-bar"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature Image -->
+          <div class="features__image-container">
+            <div class="features__image-wrapper">
+              <img src="images/gallery/hair services.jpg" alt="Precision Cuts & Styling" class="features__image active" data-feature-image="0">
+              <img src="images/gallery/hair services.jpg" alt="Color & Highlights" class="features__image" data-feature-image="1">
+              <img src="images/gallery/hair services.jpg" alt="Restorative Treatments" class="features__image" data-feature-image="2">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Spa Services Section -->
+    <section class="features-section features-section--alt section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-header__subtitle">Indulge & Unwind</p>
+          <h2 class="section-header__title">Spa Services</h2>
+          <p class="section-header__description">Escape the everyday with our luxurious spa treatments designed to rejuvenate body and soul</p>
+        </div>
+
+        <div class="features features--reversed" data-features-group="spa">
+          <!-- Feature Image -->
+          <div class="features__image-container">
+            <div class="features__image-wrapper">
+              <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&q=80" alt="Massage Therapy" class="features__image active" data-feature-image="0">
+              <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&q=80" alt="Aesthetician Services" class="features__image" data-feature-image="1">
+              <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&q=80" alt="Nails & Pedicures" class="features__image" data-feature-image="2">
+            </div>
+          </div>
+
+          <!-- Features List -->
+          <div class="features__list">
+            <!-- Feature 1: Massage -->
+            <div class="features__item active" data-feature="0">
+              <div class="features__icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+                  <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+                  <line x1="6" y1="1" x2="6" y2="4"></line>
+                  <line x1="10" y1="1" x2="10" y2="4"></line>
+                  <line x1="14" y1="1" x2="14" y2="4"></line>
+                </svg>
+              </div>
+              <div class="features__content">
+                <h3 class="features__title">Massage Therapy</h3>
+                <p class="features__description">Surrender to the healing touch of our certified massage therapists. From Swedish relaxation to deep tissue release, each session is a bespoke journey to tranquility.</p>
+                <div class="features__progress">
+                  <div class="features__progress-bar"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Feature 2: Aesthetician -->
+            <div class="features__item" data-feature="1">
+              <div class="features__icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+                  <line x1="9" y1="9" x2="9.01" y2="9"></line>
+                  <line x1="15" y1="9" x2="15.01" y2="9"></line>
+                </svg>
+              </div>
+              <div class="features__content">
+                <h3 class="features__title">Aesthetician Services</h3>
+                <p class="features__description">Reveal your most radiant complexion with our curated facial treatments. Expert aestheticians employ premium botanicals and advanced techniques to restore luminous, youthful skin.</p>
+                <div class="features__progress">
+                  <div class="features__progress-bar"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Feature 3: Nails & Pedicures -->
+            <div class="features__item" data-feature="2">
+              <div class="features__icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                  <path d="M2 17l10 5 10-5"></path>
+                  <path d="M2 12l10 5 10-5"></path>
+                </svg>
+              </div>
+              <div class="features__content">
+                <h3 class="features__title">Nails & Pedicures</h3>
+                <p class="features__description">Artistry meets relaxation in our nail studio. Immaculate manicures, indulgent pedicures, and flawless finishes—every detail perfected in an atmosphere of refined elegance.</p>
+                <div class="features__progress">
+                  <div class="features__progress-bar"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-header__subtitle">Exclusively Carried</p>
+          <h2 class="section-header__title">Our Curated Collection</h2>
+          <p class="section-header__description">We partner with the world's finest salon-exclusive brands—products you won't find on store shelves</p>
+        </div>
+
+        <div class="products-grid">
+          <!-- Davines Card -->
+          <div class="product-card">
+            <div class="product-card__logo">
+              <img src="images/gallery/davines1.png" alt="Davines">
+            </div>
+            <span class="product-card__badge">Salon Exclusive</span>
+            <h3 class="product-card__name">Davines</h3>
+            <p class="product-card__tagline">Sustainable Italian Luxury</p>
+            <p class="product-card__description">Born in Parma, Italy, Davines combines natural ingredients with advanced science. Their formulas—crafted from up to 98% natural-origin ingredients—are produced at a carbon-neutral facility, proving luxury and sustainability go hand in hand.</p>
+          </div>
+
+          <!-- Milbon Card -->
+          <div class="product-card">
+            <div class="product-card__logo">
+              <img src="images/gallery/milbon-logo.png" alt="Milbon">
+            </div>
+            <span class="product-card__badge">Salon Exclusive</span>
+            <h3 class="product-card__name">Milbon</h3>
+            <p class="product-card__tagline">Japanese Precision Hair Science</p>
+            <p class="product-card__description">Japan's leading professional hair care brand since 1965. Milbon's proprietary SSVR-Silk technology repairs hair at the nano-level, restoring density and strength from the inside out. Customized by your stylist for immediate results.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram Feed Section -->
+    <section class="instagram-section section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-header__subtitle">Follow Us</p>
+          <h2 class="section-header__title">@haydencreekluxe</h2>
+          <p class="section-header__description">See our latest styles and transformations on Instagram</p>
+        </div>
+
+        <!-- Elfsight Instagram Feed Widget -->
+        <div class="instagram-feed">
+          <script src="https://elfsightcdn.com/platform.js" async></script>
+          <div class="elfsight-app-080e79c7-5680-4a69-8a97-553ff3007238" data-elfsight-app-lazy></div>
+        </div>
+
+        <div class="instagram-section__cta">
+          <a href="https://instagram.com/haydencreekluxe" target="_blank" rel="noopener noreferrer" class="btn btn--outline">
+            Follow on Instagram
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">Hayden Creek Luxe</div>
+          <p class="footer__description">
+            Experience luxury hair styling and beauty services in the heart of Hayden, Idaho.
+            Our talented team is dedicated to helping you look and feel your best.
+          </p>
+        </div>
+
+        <div class="footer__column">
+          <h4 class="footer__heading">Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="index.html" class="footer__link">Home</a></li>
+            <li><a href="team.html" class="footer__link">Meet the Team</a></li>
+            <li><a href="about.html" class="footer__link">About Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h4 class="footer__heading">Contact</h4>
+          <ul class="footer__links">
+            <li class="footer__link">8270 N Government Wy, Hayden, ID 83835</li>
+            <li><a href="tel:+12085783555" class="footer__link">(208) 578-3555</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h4 class="footer__heading">Hours</h4>
+          <ul class="footer__links">
+            <li class="footer__link">Mon - Fri: 9am - 7pm</li>
+            <li class="footer__link">Saturday: 9am - 5pm</li>
+            <li class="footer__link">Sunday: Closed</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2024 Hayden Creek Luxe Salon. All rights reserved.</p>
+        <div class="footer__social">
+          <a href="#" class="footer__social-link" aria-label="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/>
+              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+              <circle cx="18" cy="6" r="1.5"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Site JavaScript -->
+  <script src="js/hero.js"></script>
+  <script src="js/features.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
