@@ -112,6 +112,7 @@
     gap: var(--space-8);
     transition: right var(--transition-base);
     box-shadow: var(--shadow-xl);
+    z-index: var(--z-fixed);
   }
 
   .nav__menu.active {
